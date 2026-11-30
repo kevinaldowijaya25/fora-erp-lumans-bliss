@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FORA x Lumans Bliss | ERP Produksi & Inventaris</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="login" hidden>
+  <div class="login-art">
+    <div class="brand"><span class="logo">F</span> FORA × LUMANS BLISS</div>
+    <p class="eyebrow">SISTEM MANAJEMEN PRODUKSI & INVENTARIS</p>
+    <h1>Produksi terukur,<br>persediaan terkendali.</h1>
+    <p>Satu tempat untuk produksi, bahan baku, produk jadi, stock opname, dan prediksi kebutuhan stok.</p>
+    <div class="chips"><span>Bill of Materials otomatis</span><span>Audit trail aktivitas</span><span>Reorder point & notifikasi</span><span>Hak akses berbasis peran</span></div>
+  </div>
+  <form class="login-form" id="loginForm">
+    <h2>Selamat Datang Kembali</h2>
+    <p class="muted">Masuk untuk mengelola produksi dan inventaris Lumans Bliss.</p>
+    <label>Username / Email<input name="username" autocomplete="username" required></label>
+    <label>Kata Sandi<input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn">Masuk</button>
+    <p class="err" id="loginErr"></p>
+    <div class="demo" id="demoBox" hidden>
+      <b>Akun demo</b> (kata sandi: Lumans1234)
+      <button type="button" data-u="manager@lumansbliss.com">manager@lumansbliss.com <i>Manajer</i></button>
+      <button type="button" data-u="gudang@lumansbliss.com">gudang@lumansbliss.com <i>Staf Gudang</i></button>
+      <button type="button" data-u="produksi@lumansbliss.com">produksi@lumansbliss.com <i>Staf Produksi</i></button>
+    </div>
+  </form>
+</div>
+<div id="app" hidden>
+  <aside>
+    <div class="brand"><span class="logo">F</span><div>FORA × LUMANS BLISS<small>Production & Inventory</small></div></div>
+    <nav id="nav"></nav>
+    <div class="me"><div class="avatar" id="av"></div><div><b id="meName"></b><small id="meRole"></small></div></div>
+    <button class="link" id="logout">Keluar</button>
+  </aside>
+  <main><h1 id="title"></h1><div id="view"></div></main>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast"></div>
+<script src="/app.js"></script>
+</body>
+</html>
